@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07111d">
+  <meta name="description" content="TRADING PLAN 2027 — personal trading planner">
+  <title>TRADING PLAN 2027</title>
+  <link rel="icon" href="assets/icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <img src="assets/icon.png" alt="" class="brand-icon">
+        <div><strong>TRADING PLAN</strong><span>2027 EDITION</span></div>
+      </div>
+      <nav class="nav">
+        <button class="nav-link active" data-view="dashboard"><span>▦</span><b data-i18n="dashboard">لوحة التحكم</b></button>
+        <button class="nav-link" data-view="plan"><span>◎</span><b data-i18n="plan">خطة التداول</b></button>
+        <button class="nav-link" data-view="rules"><span>◇</span><b data-i18n="rules">قواعد الانضباط</b></button>
+        <button class="nav-link" data-view="journal"><span>▤</span><b data-i18n="journal">سجل الصفقات</b></button>
+        <button class="nav-link" data-view="calendar"><span>▦</span><b data-i18n="calendar">التقويم</b></button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="goal-mini"><span data-i18n="bigGoal">الهدف الكبير</span><strong>🚘 <span data-i18n="dreamCar">سيارة الأحلام</span></strong><small>2027</small></div>
+        <button id="langBtn" class="language-btn">EN / عربي</button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <div class="eyebrow">FUNDED TRADER MARKETS · MT5</div>
+          <h1 id="pageTitle" data-i18n="dashboard">لوحة التحكم</h1>
+        </div>
+        <div class="top-actions"><span class="status"><i></i><span data-i18n="planFixed">الخطة ثابتة</span></span><button id="notifyBtn" class="icon-btn" title="Notifications">♧</button></div>
+      </header>
+
+      <section class="view active" id="dashboard">
+        <div class="hero-card">
+          <div><div class="eyebrow" data-i18n="challenge">التحدي الحالي</div><h2>FTM · 2 STEP</h2><p data-i18n="accountLine">حساب تمويل $5,000 · المرحلة الأولى · MT5</p></div>
+          <div class="hero-balance"><small data-i18n="startingBalance">الرصيد المسجل</small><strong>$5,821</strong><span>XAUUSD · GOLD</span></div>
+        </div>
+        <div class="stats-grid">
+          <article class="stat-card"><span data-i18n="dailyTarget">الهدف اليومي</span><strong class="green">$40</strong><small data-i18n="dailyTargetSub">هدف شخصي يومي</small></article>
+          <article class="stat-card"><span data-i18n="maxLoss">أقصى خسارة يومية</span><strong class="red">$15</strong><small data-i18n="stopRule">توقف بعد بلوغ الحد</small></article>
+          <article class="stat-card"><span data-i18n="lotSize">حجم العقد</span><strong>0.03</strong><small>XAUUSD</small></article>
+          <article class="stat-card"><span data-i18n="riskReward">العائد للمخاطرة</span><strong>1:3</strong><small data-i18n="oneTrade">صفقة واحدة يومياً</small></article>
+        </div>
+        <div class="content-grid">
+          <article class="panel session-panel">
+            <div class="panel-heading"><div><span class="eyebrow">TRADING SESSION</span><h3 data-i18n="session">جلسة التداول</h3></div><span class="pill blue">16:00 — 22:00</span></div>
+            <div class="session-track"><div class="track-fill"></div></div>
+            <div class="session-times"><span>16:00 <small data-i18n="start">البداية</small></span><span>22:00 <small data-i18n="end">النهاية</small></span></div>
+            <div class="notice"><b>!</b><span data-i18n="sessionNotice">لا تدخل خارج وقت الجلسة أو بدون اكتمال الـ Setup.</span></div>
+          </article>
+          <article class="panel">
+            <div class="panel-heading"><div><span class="eyebrow">DAILY CHECKLIST</span><h3 data-i18n="beforeTrade">قبل التداول</h3></div><span class="pill green" data-i18n="discipline">الانضباط</span></div>
+            <label class="check-row"><input type="checkbox"><span data-i18n="check1">أنا هادئ ولست مستعجلاً</span></label>
+            <label class="check-row"><input type="checkbox"><span data-i18n="check2">الـ Setup ديالي مكتمل</span></label>
+            <label class="check-row"><input type="checkbox"><span data-i18n="check3">تأكدت من الإشارات</span></label>
+            <label class="check-row"><input type="checkbox"><span data-i18n="check4">المخاطرة لا تتجاوز $15</span></label>
+            <label class="check-row"><input type="checkbox"><span data-i18n="check5">لم أفتح صفقة اليوم</span></label>
+          </article>
+        </div>
+        <div class="panel quote-panel"><span class="quote-mark">“</span><div><strong data-i18n="quote">الصبر واحترام الـ Setup أهم من كثرة الصفقات.</strong><small data-i18n="quoteSub">احمِ رأس المال أولاً. هدفك سيارة الأحلام قبل نهاية 2027.</small></div></div>
+      </section>
+
+      <section class="view" id="plan">
+        <div class="section-intro"><span class="eyebrow">MY FIXED PLAN</span><h2 data-i18n="planTitle">خطة التداول 2027</h2><p data-i18n="planDesc">هذه هي المعلومات المعتمدة في خطتك. لا تتغير إلا بتعديلك لها.</p></div>
+        <div class="plan-grid">
+          <div class="panel"><h3 data-i18n="accountDetails">تفاصيل الحساب</h3><dl>
+            <div><dt data-i18n="firm">شركة التمويل</dt><dd>Funded Trader Markets</dd></div>
+            <div><dt data-i18n="challengeType">نوع التحدي</dt><dd>2 Step · $5,000</dd></div>
+            <div><dt data-i18n="platform">المنصة</dt><dd>MetaTrader 5 (MT5)</dd></div>
+            <div><dt data-i18n="market">السوق</dt><dd>XAUUSD — Gold</dd></div>
+            <div><dt data-i18n="recordedBalance">الرصيد الذي سجلته</dt><dd>$5,821</dd></div>
+          </dl></div>
+          <div class="panel"><h3 data-i18n="riskManagement">إدارة المخاطر</h3><dl>
+            <div><dt data-i18n="lotSize">حجم العقد</dt><dd>0.03</dd></div>
+            <div><dt data-i18n="riskReward">Risk / Reward</dt><dd>1:3</dd></div>
+            <div><dt data-i18n="dailyTarget">الهدف اليومي</dt><dd class="green">$40</dd></div>
+            <div><dt data-i18n="maxLoss">أقصى خسارة يومية</dt><dd class="red">$15</dd></div>
+            <div><dt data-i18n="tradesLimit">عدد الصفقات</dt><dd data-i18n="onePerDay">صفقة واحدة فقط يومياً</dd></div>
+          </dl></div>
+          <div class="panel"><h3 data-i18n="schedule">التوقيت</h3><dl>
+            <div><dt data-i18n="sessionStart">بداية التداول</dt><dd>16:00</dd></div>
+            <div><dt data-i18n="sessionEnd">نهاية التداول</dt><dd>22:00</dd></div>
+            <div><dt data-i18n="timezone">التوقيت</dt><dd data-i18n="localTime">التوقيت المحلي — أكّده حسب منصتك</dd></div>
+          </dl></div>
+          <div class="panel goal-card"><span class="eyebrow">2027 · MAIN GOAL</span><div class="car">🚘</div><h3 data-i18n="dreamCar">شراء سيارة الأحلام</h3><p data-i18n="byEnd">قبل نهاية سنة 2027</p></div>
+        </div>
+        <div class="notice warning"><b>!</b><span data-i18n="riskNote">تنبيه: $5,821 هو الرصيد الذي زودتني به، بينما حجم حساب التحدي هو $5,000. تحقق دائماً من حدود FTM الرسمية داخل لوحة حسابك.</span></div>
+      </section>
+
+      <section class="view" id="rules">
+        <div class="section-intro"><span class="eyebrow">DISCIPLINE FIRST</span><h2 data-i18n="rulesTitle">قواعدي غير القابلة للتفاوض</h2><p data-i18n="rulesDesc">اقرأها قبل كل جلسة. لا صفقة تستحق كسر الخطة.</p></div>
+        <div class="rules-grid">
+          <article class="rule-card"><span>01</span><h3 data-i18n="rulePatience">الصبر وعدم التسرع</h3><p data-i18n="rulePatienceText">ممنوع الدخول باستعجال. أنتظر الفرصة المناسبة ولا أطارد السعر إذا فاتتني.</p></article>
+          <article class="rule-card"><span>02</span><h3 data-i18n="ruleSetup">احترام الـ Setup</h3><p data-i18n="ruleSetupText">ممنوع الدخول خارج الـ Setup ديالي. لا دخول حتى تكتمل جميع الشروط وتتأكد الإشارات.</p></article>
+          <article class="rule-card"><span>03</span><h3 data-i18n="ruleOne">صفقة واحدة فقط</h3><p data-i18n="ruleOneText">صفقة واحدة في اليوم. بعد تسجيلها لا أبحث عن صفقة ثانية.</p></article>
+          <article class="rule-card"><span>04</span><h3 data-i18n="ruleRisk">احترام حد الخسارة</h3><p data-i18n="ruleRiskText">الحد الشخصي $15 في اليوم. إذا وصلت إليه أتوقف فوراً ولا أضاعف اللوت.</p></article>
+          <article class="rule-card"><span>05</span><h3 data-i18n="ruleRevenge">ممنوع الانتقام من السوق</h3><p data-i18n="ruleRevengeText">لا Revenge Trading ولا محاولة تعويض الخسارة بصفقة متسرعة.</p></article>
+          <article class="rule-card"><span>06</span><h3 data-i18n="ruleEmotion">التحكم في العواطف</h3><p data-i18n="ruleEmotionText">لا أتداول بسبب الملل أو الخوف أو الطمع أو الخوف من ضياع الفرصة.</p></article>
+          <article class="rule-card"><span>07</span><h3 data-i18n="ruleTime">احترام وقت التداول</h3><p data-i18n="ruleTimeText">التداول فقط من 16:00 إلى 22:00. خارج هذا الوقت لا دخول.</p></article>
+          <article class="rule-card"><span>08</span><h3 data-i18n="ruleProtect">حماية رأس المال</h3><p data-i18n="ruleProtectText">رأس المال أولاً. لا أغيّر الاستراتيجية أو المخاطرة بسبب نتيجة صفقة واحدة.</p></article>
+        </div>
+      </section>
+
+      <section class="view" id="journal">
+        <div class="section-intro"><span class="eyebrow">TRADE JOURNAL</span><h2 data-i18n="journalTitle">سجل الصفقات</h2><p data-i18n="journalDesc">سجل نتائجك يدوياً. البيانات تحفظ على نفس المتصفح والجهاز.</p></div>
+        <form id="tradeForm" class="panel trade-form">
+          <div class="form-grid">
+            <label><span data-i18n="date">التاريخ</span><input type="date" id="tradeDate" required></label>
+            <label><span data-i18n="direction">الاتجاه</span><select id="direction"><option value="BUY">BUY</option><option value="SELL">SELL</option></select></label>
+            <label><span data-i18n="entry">سعر الدخول</span><input type="number" step="any" id="entry" placeholder="مثال: 2650.50"></label>
+            <label><span data-i18n="exit">سعر الخروج</span><input type="number" step="any" id="exit" placeholder="مثال: 2660.50"></label>
+            <label><span data-i18n="resultUsd">النتيجة بالدولار</span><input type="number" step="0.01" id="result" required placeholder="مثال: 40 أو -15"></label>
+            <label><span data-i18n="setupNote">ملاحظة الـ Setup</span><input type="text" id="setup" placeholder="Setup name"></label>
+          </div>
+          <button class="primary-btn" type="submit" data-i18n="saveTrade">حفظ الصفقة</button>
+          <p class="form-hint" data-i18n="journalHint">هذا السجل لا يتصل بـ MT5 ولا ينفذ صفقات؛ هو للتوثيق اليدوي فقط.</p>
+        </form>
+        <div class="journal-summary" id="journalSummary"></div>
+        <div class="panel table-panel"><div class="panel-heading"><h3 data-i18n="history">سجل النتائج</h3><button id="clearTrades" class="text-btn" type="button" data-i18n="clear">مسح السجل</button></div><div class="table-wrap"><table><thead><tr><th data-i18n="date">التاريخ</th><th data-i18n="direction">الاتجاه</th><th data-i18n="resultUsd">النتيجة ($)</th><th data-i18n="setupNote">Setup</th><th></th></tr></thead><tbody id="tradeRows"><tr><td colspan="5" class="empty" data-i18n="empty">لا توجد صفقات مسجلة بعد.</td></tr></tbody></table></div></div>
+      </section>
+
+      <section class="view" id="calendar">
+        <div class="section-intro"><span class="eyebrow">2027 CALENDAR</span><h2 data-i18n="calendarTitle">تقويم التداول 2027</h2><p data-i18n="calendarDesc">الأيام التي سجلت فيها صفقاتك ستظهر هنا.</p></div>
+        <div class="panel calendar-panel"><div class="calendar-head"><button id="prevMonth">‹</button><h3 id="monthLabel">January 2027</h3><button id="nextMonth">›</button></div><div class="calendar-grid" id="calendarGrid"></div><div class="calendar-legend"><span><i class="profit-dot"></i><span data-i18n="profitDay">يوم رابح</span></span><span><i class="loss-dot"></i><span data-i18n="lossDay">يوم خاسر</span></span></div></div>
+      </section>
+
+      <footer>TRADING PLAN 2027 <span>·</span> DISCIPLINE OVER EMOTION</footer>
+    </main>
+  </div>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
